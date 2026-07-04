@@ -1,0 +1,157 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myntra Clone</title>
+    <link rel="stylesheet" href="myntra.css"/>
+    <link rel="stylesheet" href="responsive.css"/>
+     <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+/>
+</head>
+<body>
+    <header class="container">
+      <nav class="flex spacearound">
+        <div class="left ">
+             <img 
+             id="logo"
+             src="photos/logomyntra.png"/>
+             <span class="mobile-logo-text">Myntra</span>
+             <ul class="flex items-center justify-center uppercase semibold">
+               
+                <li id="men">Men</li>
+                <li id="women">Women</li>
+                <li id="kids">Kids</li>
+                 <li id="home">Home and Living</li>
+                 <li id="beauty">Beauty</li>
+                 
+             </ul>
+        </div>
+
+        <div class="right flex items-center spacearound justify-center uppercase semibold">
+           
+            <input
+            id="search-box"
+            placeholder="Search for products,brands and more"
+             class="search" 
+             type="text"/>
+           <div class="profile mx-2 "> Profile<i class="fa-regular fa-circle-user"></i></div>
+       <a href="wishlist.html" class="heart mx-2">
+    <span>Wishlist</span>
+    <i class="fa-regular fa-heart"></i>
+    <span class="wishlist-count">0</span>
+</a>
+
+<a href="myntrabag.html" class="cart mx-2">
+    <span>Cart</span>
+    <i class="fa-brands fa-opencart"></i>
+    <span class="bag-item-count">0</span>
+</a>
+        </div>
+      </nav>  
+    </header>
+
+    <section class="hero-slider" id="hero-slider">
+      <div class="slide active">
+        <img src="photos/mbanner1.png" alt="">
+      </div>
+      <div class="slide">
+         <img src="photos/mbanner2.png" alt="">
+      </div>
+      <div class="slide">
+         <img src="photos/mbanner3.png" alt="">
+      </div>
+      <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot "></span>
+        <span class="dot "></span>
+      </div>
+    </section>
+    
+   
+
+
+  <main>
+
+<div class="section-heading" id="trending-section">
+
+    <div class="heading-row">
+
+        <div>
+
+        <h2>Trending Now</h2>
+
+      <p>Discover the latest styles picked just for you......</p>
+
+      </div>
+
+        <div class="sort-box">
+
+            <label for="sort-select">Sort By</label>
+
+            <select id="sort-select">
+
+                <option value="default">Recommended</option>
+
+                <option value="low-high">Price: Low to High</option>
+
+                <option value="high-low">Price: High to Low</option>
+
+                <option value="rating">Customer Rating</option>
+
+                <option value="discount">Biggest Discount</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="items_container"></div>
+
+</main>
+
+
+     <footer class="footer">
+      <div class="footer-column">
+        <h4>ONLINE SHOPPING</h4>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">Kids</a>
+        <a href="#">Home & Living</a>
+        <a href="#">Beauty</a>
+       
+      </div>
+      <div class="footer-column">
+        <h4>CUSTOMER POLICIES</h4>
+         <a href="#">Contact Us </a>
+         <a href="#">FAQ</a>
+         <a href="#">Terms Of Use</a>
+         <a href="#">Track Orders</a>
+         <a href="#">Shipping</a>
+      </div>
+      <div class="footer-column">
+        <h4>EXPERIENCE MYNTRA APP </h4>
+        <div class="app-buttons">
+        <img src="photos/myntra.png" alt=""/>
+        </div>
+      </div>
+       <div class="social-icons">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+    </div>
+
+</footer>
+     </footer>
+     <div id="toast"></div>
+     <script src="myntraIm.js"></script>
+    <script src="myntra.js"></script>
+</body>
+</html>

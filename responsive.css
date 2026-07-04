@@ -1,0 +1,234 @@
+/* ===========================
+        TABLET
+=========================== */
+
+@media (max-width:768px){
+
+.container{
+    padding:0 20px;
+}
+
+.search{
+    width:90%;
+}
+
+.hero-slider{
+    height:250px;
+}
+
+.item-container{
+    width:45%;
+}
+
+.footer{
+    padding:40px 20px;
+}
+
+}
+
+
+
+/* ===========================
+        MOBILE
+=========================== */
+
+@media (max-width:480px){
+
+.container{
+    padding:0 15px;
+}
+
+nav{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+/* ---------- Top Header ---------- */
+
+.left{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:0;
+}
+
+.mobile-logo{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.mobile-logo img{
+    width:34px;
+    height:34px;
+}
+
+.mobile-logo-text{
+    display:block;
+    font-size:22px;
+    font-weight:700;
+    color:#ff3f6c;
+}
+
+/* ---------- Icons ---------- */
+
+.right{
+
+    margin:0;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+/* Hide Profile */
+
+.profile{
+    display:none;
+}
+
+/* Show only icons */
+
+.heart,
+.cart{
+
+    font-size:0;
+
+    text-decoration:none;
+
+    color:#282c3f;
+}
+
+.heart i,
+.cart i{
+
+    font-size:22px;
+}
+
+/* Hide Number Badges */
+
+.wishlist-count,
+.bag-item-count{
+    display:none;
+}
+
+/* ---------- Search ---------- */
+
+.search{
+
+    width:100%;
+
+    margin:0;
+
+    padding:10px;
+}
+
+/* ---------- Menu ---------- */
+
+.left ul{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:14px;
+
+    margin-top:15px;
+
+    padding:0;
+}
+
+.left ul li{
+
+    font-size:11px;
+}
+
+/* ---------- Banner ---------- */
+
+.hero-slider{
+
+    height:170px;
+}
+
+/* ---------- Heading ---------- */
+
+.section-heading h2{
+
+    font-size:24px;
+}
+
+.section-heading p{
+
+    font-size:13px;
+}
+
+/* ---------- Sort ---------- */
+
+.heading-row{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:15px;
+}
+
+.sort-box{
+
+    width:100%;
+}
+
+#sort-select{
+
+    width:100%;
+}
+
+/* ---------- Products ---------- */
+
+.items_container{
+
+    width:95%;
+
+    gap:18px;
+}
+
+.item-container{
+
+    width:100%;
+}
+
+.item-image{
+
+    height:320px;
+}
+
+/* ---------- Footer ---------- */
+
+.footer{
+
+    flex-direction:column;
+
+    gap:25px;
+
+    padding:35px 20px;
+}
+
+.footer-column{
+
+    width:100%;
+}
+
+.social-icons{
+
+    justify-content:flex-start;
+}
+
+}

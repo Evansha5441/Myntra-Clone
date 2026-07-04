@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myntra</title>
+    <link rel="stylesheet" href="myntra.css">
+    <link rel="stylesheet" href="myntrabag.css">
+    <link rel="stylesheet" href="responsive.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+      <header class="container">
+      <nav class="flex spacearound">
+        <div class="left ">
+             <img src="photos/logomyntra.png"/>
+             <ul class="flex items-center justify-center uppercase semibold">
+               
+                <li>Men</li>
+                <li>Women</li>
+                <li>Kids</li>
+                 <li>Home and Living</li>
+                 <li>Beauty</li>
+                 <li>Studio</li>
+             </ul>
+        </div>
+
+        <div class="right flex items-center spacearound justify-center uppercase semibold">
+           
+            <input
+            placeholder="Search for products,brands and more"
+             class="search" type="text"/>
+           <div class="profile mx-2 "> Profile<i class="fa-regular fa-circle-user"></i></div>
+         <a 
+         href="wishlist.html"
+         class="heart mx-2">Wishlist 
+         <i class="fa-regular fa-heart"></i>
+        </a>
+         <div 
+         class="cart mx-2">
+         Cart 
+         <i class="fa-brands fa-opencart"></i>
+           <span class="bag-item-count">0</span>
+         
+        </div>
+        </div>
+      </nav>  
+    </header>
+  <main class="bag">
+    <div class="bag-page">
+        <div class="bag-items-container">
+          </div>
+    <div class="bag-summary">
+        <h4>PRICE DETAILS</h4>
+        <div class="price-row">
+          <span >Total MRP</span>
+          <span id="total-mrp">Rs 0</span>
+          <div class="price-row">
+    <span>Discount</span>
+    <span id="discount" class="green">- Rs 0</span>
+</div>
+        </div>
+        <div class="price-row">
+          <span >Convinience Fee</span>
+          <span id="delivery-charge">Rs 99</span>
+        </div>
+        <hr>
+        <div class="price-row-total">
+          <span>Total Amount</span>
+          <span id="final-payment">Rs 0</span>
+        </div>
+        <button class="place-order-btn">PLACE ORDER</button>
+       </div>
+   </div>
+  </main>
+
+
+       <footer class="footer">
+      <div class="footer-column">
+        <h4>ONLINE SHOPPING</h4>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">Kids</a>
+        <a href="#">Home & Living</a>
+        <a href="#">Beauty</a>
+       
+      </div>
+      <div class="footer-column">
+        <h4>CUSTOMER POLICIES</h4>
+         <a href="#">Contact Us </a>
+         <a href="#">FAQ</a>
+         <a href="#">Terms Of Use</a>
+         <a href="#">Track Orders</a>
+         <a href="#">Shipping</a>
+      </div>
+      <div class="footer-column">
+        <h4>EXPERIENCE MYNTRA APP </h4>
+        <div class="app-buttons">
+        <img src="photos/myntra.png" alt=""/>
+        </div>
+      </div>
+       <div class="social-icons">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+    </div>
+
+</footer>
+     </footer>
+
+     <script src="myntraIm.js"></script>
+    
+     <script src="myntrabag.js"></script>
+</body>
+</html>
