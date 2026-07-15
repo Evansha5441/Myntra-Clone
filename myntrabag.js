@@ -7,6 +7,16 @@ function onLoad(){
     console.log(bagItemObjects);
      displayBagItems();
      displayBagSummary();
+     const user = JSON.parse(localStorage.getItem("user"));
+
+const profileName = document.querySelector("#profile-name");
+
+if(user && profileName){
+
+    const firstName = user.name.split(" ")[0];
+
+    profileName.innerText = `Hi, ${firstName}`;
+}
 }
 function loadBagItemObjects(){
     console.log(items);
@@ -83,3 +93,56 @@ function  generateItemHTML(item){
        </div>
         
       `}
+
+const menBtn = document.querySelector("#men");
+const womenBtn = document.querySelector("#women");
+const kidsBtn = document.querySelector("#kids");
+const homeBtn = document.querySelector("#home");
+const beautyBtn = document.querySelector("#beauty");
+const logo = document.querySelector("#logo");
+
+logo?.addEventListener("click", () => {
+    window.location.href = "myntra.html";
+});
+
+menBtn?.addEventListener("click", () => {
+    window.location.href = "myntra.html?category=men";
+});
+
+womenBtn?.addEventListener("click", () => {
+    window.location.href = "myntra.html?category=women";
+});
+
+kidsBtn?.addEventListener("click", () => {
+    window.location.href = "myntra.html?category=kids";
+});
+
+homeBtn?.addEventListener("click", () => {
+    window.location.href = "myntra.html?category=home";
+});
+
+beautyBtn?.addEventListener("click", () => {
+    window.location.href = "myntra.html?category=beauty";
+});
+
+const user = JSON.parse(localStorage.getItem("user"));
+
+const loginText = document.querySelector("#mobile-login-text");
+const loginLink = document.querySelector("#mobile-login-link");
+
+if(user){
+
+    const firstName = user.name.split(" ")[0];
+
+    loginText.innerText = `Hi, ${firstName}`;
+
+    // Login page par na le jaaye
+    loginLink.href = "#";
+
+}else{
+
+    loginText.innerText = "Login";
+
+    loginLink.href = "login.html";
+
+}

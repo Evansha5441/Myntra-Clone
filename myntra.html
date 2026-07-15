@@ -1,4 +1,4 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -16,9 +16,11 @@
       <nav class="flex spacearound">
         <div class="left ">
              <img 
-             id="logo"
+             class="logo"
              src="photos/logomyntra.png"/>
-             <span class="mobile-logo-text">Myntra</span>
+             <span 
+             id="logo"
+             class="mobile-logo-text">Myntra</span>
              <ul class="flex items-center justify-center uppercase semibold">
                
                 <li id="men">Men</li>
@@ -30,19 +32,24 @@
              </ul>
         </div>
 
-        <div class="right flex items-center spacearound justify-center uppercase semibold">
+        <div class="right">
            
             <input
             id="search-box"
             placeholder="Search for products,brands and more"
              class="search" 
              type="text"/>
-           <div class="profile mx-2 "> Profile<i class="fa-regular fa-circle-user"></i></div>
-       <a href="wishlist.html" class="heart mx-2">
-    <span>Wishlist</span>
-    <i class="fa-regular fa-heart"></i>
-    <span class="wishlist-count">0</span>
+<a href="login.html" class="profile mx-2">
+   <i class="fa-regular fa-circle-user"></i>
+    <span id="profile-name">Profile</span>
+   
 </a>
+         <a 
+         href="wishlist.html"
+         class="heart mx-2">Wishlist 
+         <i class="fa-regular fa-heart"></i>
+        </a>
+   
 
 <a href="myntrabag.html" class="cart mx-2">
     <span>Cart</span>
@@ -147,7 +154,12 @@
             <i class="fa-brands fa-youtube"></i>
         </div>
     </div>
-
+<div class="mobile-login">
+    <a href="login.html" id="mobile-login-link">
+        <i class="fa-regular fa-circle-user"></i>
+        <span id="mobile-login-text">Login</span>
+    </a>
+</div>
 </footer>
      </footer>
      <div id="toast"></div>

@@ -13,15 +13,16 @@
       <header class="container">
       <nav class="flex spacearound">
         <div class="left ">
-             <img src="photos/logomyntra.png"/>
+             <img 
+             id="logo"
+             src="photos/logomyntra.png"/>
              <ul class="flex items-center justify-center uppercase semibold">
                
-                <li>Men</li>
-                <li>Women</li>
-                <li>Kids</li>
-                 <li>Home and Living</li>
-                 <li>Beauty</li>
-                 <li>Studio</li>
+                 <li id="men">Men</li>
+                <li id="women">Women</li>
+                <li id="kids">Kids</li>
+                 <li id="home">Home and Living</li>
+                 <li id="beauty">Beauty</li>
              </ul>
         </div>
 
@@ -30,7 +31,11 @@
             <input
             placeholder="Search for products,brands and more"
              class="search" type="text"/>
-           <div class="profile mx-2 "> Profile<i class="fa-regular fa-circle-user"></i></div>
+   <a href="login.html" class="profile mx-2">
+      <i class="fa-regular fa-circle-user"></i>
+    <span id="profile-name">Profile</span>
+  
+</a>
          <a class="heart mx-2">Wishlist
              <i class="fa-regular fa-heart"></i>
              <span class="wishlist-count">0</span>
@@ -87,9 +92,14 @@
             <i class="fa-brands fa-youtube"></i>
         </div>
     </div>
-
+<div class="mobile-login">
+    <a href="login.html" id="mobile-login-link">
+        <i class="fa-regular fa-circle-user"></i>
+        <span id="mobile-login-text">Login</span>
+    </a>
+</div>
 </footer>
-     </footer>
+    
 
      <script src="myntraIm.js"></script>
     

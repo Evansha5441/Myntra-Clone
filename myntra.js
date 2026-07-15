@@ -12,6 +12,22 @@
  displayItemonHomePage();
  displayBagIcon();
  displayWishlistIcon();
+  const params = new URLSearchParams(window.location.search);
+ const category = params.get("category");
+
+ if(category){
+    filterCategory(category);
+ }
+ const user = JSON.parse(localStorage.getItem("user"));
+
+const profileName = document.querySelector("#profile-name");
+
+if(user && profileName){
+
+    const firstName = user.name.split(" ")[0];
+
+    profileName.innerText = `Hi, ${firstName}`;
+}
  }
 onLoad();
 
@@ -233,15 +249,18 @@ logo.addEventListener("click",()=>{
 //wishlist
 
 function displayWishlistIcon(){
-  let wishlistCountElement=document.querySelector(".wishlist-count");
 
-  if(wishlistItems.length>0){
-    wishlistCountElement.style.visibility="visible";
-    wishlistCountElement.innerText=wishlistItems.length;
+    const wishlistCountElement = document.querySelector(".wishlist-count");
 
-  }else{
-    wishlistCountElement.style.visibility="hidden";
-  }
+    if(!wishlistCountElement) return;
+
+    if(wishlistItems.length > 0){
+        wishlistCountElement.style.visibility = "visible";
+        wishlistCountElement.innerText = wishlistItems.length;
+    }else{
+        wishlistCountElement.style.visibility = "hidden";
+    }
+
 }
 
 
@@ -276,3 +295,26 @@ sortSelect.addEventListener("change",()=>{
 function openProduct(id){
   window.location.href=`product.html?id=${id}`;
 }
+
+const user = JSON.parse(localStorage.getItem("user"));
+
+const loginText = document.querySelector("#mobile-login-text");
+const loginLink = document.querySelector("#mobile-login-link");
+
+if(user){
+
+    const firstName = user.name.split(" ")[0];
+
+    loginText.innerText = `Hi, ${firstName}`;
+
+    // Login page par na le jaaye
+    loginLink.href = "#";
+
+}else{
+
+    loginText.innerText = "Login";
+
+    loginLink.href = "login.html";
+
+}
+
